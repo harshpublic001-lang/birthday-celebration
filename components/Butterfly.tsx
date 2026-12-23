@@ -38,40 +38,41 @@ type NoteData = {
   id: string;
   title: string;
   text: string;
-  accent: string; // hex, drives wing color + fold mark
+  accent: string;
+  _id?: string;
 };
 
 const DEFAULT_NOTES: NoteData[] = [
   {
-    id: "n1",
-    title: "01",
-    text: "Every butterfly escapes... except me. I've been happily in love with you, Sweety, since day one. 🤍",
-    accent: "#D98E7E",
+    "id": "n1",
+    "title": "01",
+    "text": "Every butterfly escapes... except me. Some people make ordinary moments feel extraordinary. You've been a part of many such moments for me. 🤍",
+    "accent": "#ed719e"
   },
   {
-    id: "n2",
-    title: "02",
-    text: "Is butterfly ki tarah meri har khushi ka raasta bhi aakhir tum tak hi aakar rukta hai, Sweety. 🫶",
-    accent: "#C9A15E",
+    "id": "n2",
+    "title": "02",
+    "text": "Is butterfly ki tarah meri har khushi ka raasta bhi aakhir tum tak hi aakar rukta hai, Cutu. 🫶",
+    "accent": "#ffffff"
   },
   {
-    id: "n3",
-    title: "03",
-    text: "Tumne butterfly ko touch kiya... aur meri heartbeat phir se skip kar gayi, my beautiful girl. 😭❤️",
-    accent: "#7E9C68",
+    "id": "n3",
+    "title": "03",
+    "text": "I hope you never forget how special you are. Not just today, but on all the ordinary days too. 🌷",
+    "accent": "#94e3fe"
   },
   {
-    id: "n4",
-    title: "04",
-    text: "Looks like you're really good at catching butterflies... no wonder you caught my heart so effortlessly. ❤️",
-    accent: "#B27A94",
+    "id": "n4",
+    "title": "04",
+    "text": "Looks like you're really good at catching butterflies... no wonder you caught my heart so effortlessly. ❤️",
+    "accent": "#ff6251"
   },
   {
-    id: "n5",
-    title: "05",
-    text: "Happy Birthday to my favorite girl in the world! You own my whole heart forever, Sweety. 🦋✨",
-    accent: "#7C8FA6",
-  },
+    "id": "n5",
+    "title": "05",
+    "text": "No matter what this new chapter brings, I genuinely hope it is filled with happiness, growth, peace and everything beautiful. Happy Birthday, Bhavika! ❤️",
+    "accent": "#fff995"
+  }
 ];
 
 /* ------------------------------- utilities -------------------------------- */
